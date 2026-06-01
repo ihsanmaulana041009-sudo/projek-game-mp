@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Memory Match — MindFlip</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css">
+   
+   
+</head>
+<body>
+
+<!-- ══ TOP MENU BAR ══ -->
+<div id="top-menubar">
+  <div class="menubar-brand">MindFlip</div>
+  <div class="menubar-actions">
+    <button class="mb-btn mb-info" id="dash-btn">
+      <span>📊</span> Dashboard
+    </button>
+    <button class="mb-btn mb-home" id="home-btn">
+      <span>⌂</span> Layar Awal
+    </button>
+  </div>
+</div>
+
+<!-- ══ DASHBOARD PANEL ══ -->
+<div id="dashboard-panel">
+  <div class="dashboard-inner">
+    <div class="dashboard-header">
+      <div class="dashboard-title">Dashboard MindFlip</div>
+      <button class="btn-close-dash" id="close-dash-btn">✕</button>
+    </div>
+
+    <div class="dash-section-label">Manfaat Bermain Memory Match</div>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">🧠</span>
+        <div class="benefit-title">Melatih Memori Kerja</div>
+        <div class="benefit-desc">Memori kerja (working memory) dilatih setiap kali kamu mengingat posisi kartu yang sudah dilihat. Ini fondasi kemampuan belajar dan konsentrasi.</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">👁️</span>
+        <div class="benefit-title">Ketajaman Visual</div>
+        <div class="benefit-desc">Menghafal lokasi kartu melatih memori spasial visual — kemampuan memetakan posisi objek dalam ruang, penting untuk navigasi dan matematika.</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">⚡</span>
+        <div class="benefit-title">Kecepatan Kognitif</div>
+        <div class="benefit-desc">Tekanan waktu memaksa otakmu memproses informasi lebih cepat. Dengan latihan rutin, kecepatan rekognisi pola meningkat signifikan.</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🎯</span>
+        <div class="benefit-title">Fokus & Konsentrasi</div>
+        <div class="benefit-desc">Setiap sesi game melatih kemampuan mempertahankan perhatian tanpa distraksi — keterampilan yang makin langka di era digital.</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🔗</span>
+        <div class="benefit-title">Asosiasi & Penghubungan</div>
+        <div class="benefit-desc">Otak belajar membuat koneksi antara simbol dan posisi. Kemampuan asosiasi ini membantu pembelajaran bahasa dan hafalan materi baru.</div>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">😌</span>
+        <div class="benefit-title">Relaksasi Aktif</div>
+        <div class="benefit-desc">Berbeda dari scrolling pasif, game ini memberi otak stimulasi terarah yang meredakan stres sambil tetap menjaga ketajaman mental.</div>
+      </div>
+    </div>
+
+    <div class="dash-section-label">Fakta Sains</div>
+    <div class="science-box">
+      <h6>🔬 Apa Kata Penelitian?</h6>
+      <div class="science-stat-row">
+        <div class="sci-num">20%</div>
+        <div>Peningkatan kapasitas memori kerja setelah latihan kognitif rutin 4 minggu <em style="color:var(--text-dim)">(Klingberg et al.)</em></div>
+      </div>
+      <div class="science-stat-row">
+        <div class="sci-num">15'</div>
+        <div>Durasi ideal sesi game kognitif harian untuk hasil optimal tanpa kelelahan mental berlebih</div>
+      </div>
+      <div class="science-stat-row">
+        <div class="sci-num">2×</div>
+        <div>Otak yang terlatih konsentrasi mampu memproses informasi baru dua kali lebih efisien dibanding otak yang jarang distimulasi</div>
+      </div>
+      <div class="science-stat-row">
+        <div class="sci-num">↑</div>
+        <div>Peningkatan hippocampus (pusat memori otak) terdeteksi pada pemain game kognitif rutin dalam studi MRI longitudinal</div>
+      </div>
+    </div>
+
+    <div class="dash-section-label">Tips Bermain Lebih Baik</div>
+    <div class="tips-list">
+      <div class="tip-item">
+        <div class="tip-num">1</div>
+        <div><strong style="color:var(--text)">Gunakan Chunking.</strong> Saat kartu terbuka di awal, kelompokkan kartu berdasarkan area — misalnya "baris atas kiri ada 🦊 dan 🌈". Otak lebih mudah mengingat kelompok daripada item individual.</div>
+      </div>
+      <div class="tip-item">
+        <div class="tip-num">2</div>
+        <div><strong style="color:var(--text)">Buat Cerita Visual.</strong> Hubungkan emoji dengan cerita singkat. "Singa 🦁 di pojok kiri bawah sedang minum 🧃 di tengah baris ketiga" lebih mudah diingat daripada koordinat.</div>
+      </div>
+      <div class="tip-item">
+        <div class="tip-num">3</div>
+        <div><strong style="color:var(--text)">Scan Sebelum Aksi.</strong> Jangan langsung klik. Luangkan 1–2 detik untuk memindai semua kartu yang sudah terbuka sebelum memilih kartu berikutnya.</div>
+      </div>
+      <div class="tip-item">
+        <div class="tip-num">4</div>
+        <div><strong style="color:var(--text)">Prioritaskan Combo.</strong> Jika yakin ada pasangan, mainkan berurutan untuk membangun streak. Bonus combo ×3 memberikan +200 poin — sangat berpengaruh pada skor akhir.</div>
+      </div>
+      <div class="tip-item">
+        <div class="tip-num">5</div>
+        <div><strong style="color:var(--text)">Naik Level Bertahap.</strong> Kuasai Mudah dulu hingga akurasi konsisten di atas 80%, baru pindah ke Sedang. Membangun fondasi yang kuat lebih efektif daripada langsung mode Sulit.</div>
+      </div>
+    </div>
+
+    <div class="dash-section-label" style="margin-top:1.8rem;">Cara Kerja Game</div>
+    <div class="science-box" style="margin-bottom:0">
+      <h6>🎮 Ringkasan Mekanisme</h6>
+      <div class="science-stat-row">
+        <span style="color:var(--sand);font-weight:600;min-width:90px;">Mudah</span>
+        <span>16 kartu (8 pasang) · 120 detik · Grid 4×4 · Untuk pemanasan</span>
+      </div>
+      <div class="science-stat-row">
+        <span style="color:var(--rose);font-weight:600;min-width:90px;">Sedang</span>
+        <span>24 kartu (12 pasang) · 90 detik · Grid 4×6 · Tantangan nyata</span>
+      </div>
+      <div class="science-stat-row">
+        <span style="color:var(--clay);font-weight:600;min-width:90px;">Sulit</span>
+        <span>36 kartu (18 pasang) · 60 detik · Grid 6×6 · Uji batas memori</span>
+      </div>
+      <div class="science-stat-row" style="border-bottom:none">
+        <span style="color:var(--sage);font-weight:600;min-width:90px;">Combo</span>
+        <span>Match berturut-turut: ×2 dapat +50 bonus, ×3+ dapat +100 bonus per pasang</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ OVERLAY ══ -->
+<div id="overlay">
+  <div class="overlay-box">
+    <div id="overlay-start">
+      <div class="overlay-title">MindFlip</div>
+      <div class="overlay-sub">Memory Match Challenge</div>
+      <p style="color:var(--text-dim);font-size:.82rem;line-height:1.75;margin-bottom:1.6rem;">
+        Temukan semua pasangan kartu yang cocok sebelum waktu habis.<br>Semakin cepat dan akurat, semakin tinggi skormu.
+      </p>
+      <div class="mb-3">
+        <div class="section-label mb-2">Pilih Kesulitan</div>
+        <div class="d-flex gap-2 justify-content-center flex-wrap">
+          <button class="diff-btn active" data-diff="easy">Mudah</button>
+          <button class="diff-btn" data-diff="medium">Sedang</button>
+          <button class="diff-btn" data-diff="hard">Sulit</button>
+        </div>
+      </div>
+      <button class="btn-primary-warm" id="start-btn">Mulai Bermain</button>
+    </div>
+
+    <div id="overlay-end" class="d-none">
+      <div class="grade-badge" id="grade-badge">S</div>
+      <div class="overlay-title" id="end-title">Sempurna!</div>
+      <div class="overlay-sub" id="end-sub">Semua pasangan ditemukan</div>
+      <div class="mb-1">
+        <div class="result-stat"><span>Skor Akhir</span><span class="result-val" id="res-score">0</span></div>
+        <div class="result-stat"><span>Waktu</span><span class="result-val" id="res-time">0s</span></div>
+        <div class="result-stat"><span>Percobaan</span><span class="result-val" id="res-moves">0</span></div>
+        <div class="result-stat"><span>Akurasi</span><span class="result-val" id="res-acc">0%</span></div>
+        <div class="result-stat"><span>Combo Tertinggi</span><span class="result-val" id="res-combo">0</span></div>
+      </div>
+      <div class="d-flex gap-2 justify-content-center flex-wrap mt-2">
+        <button class="btn-primary-warm" id="restart-btn">Main Lagi</button>
+        <button class="btn-ghost-rose" id="menu-btn">Menu</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ MAIN ══ -->
+<div class="container-fluid px-3 px-md-4" style="position:relative;z-index:5;max-width:860px;margin:0 auto;">
+
+  <header class="mb-3">
+    <h1>MindFlip</h1>
+    <p class="tagline">Memory Match Challenge</p>
+  </header>
+
+  <!-- HUD -->
+  <div id="hud" class="row g-2 mb-3">
+    <div class="col-3">
+      <div class="hud-box">
+        <div class="hud-label">Waktu</div>
+        <div class="hud-value" id="timer-display">00:00</div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="hud-box">
+        <div class="hud-label">Skor</div>
+        <div class="hud-value" id="score-display">0</div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="hud-box">
+        <div class="hud-label">Langkah</div>
+        <div class="hud-value" style="color:var(--text-md)" id="moves-display">0</div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="hud-box">
+        <div class="hud-label">Combo</div>
+        <div class="hud-value" id="combo-display">×1</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Progress -->
+  <div class="mb-2">
+    <div class="d-flex justify-content-between mb-1">
+      <span class="section-label">Progres</span>
+      <span class="section-label" id="pair-progress">0 / 0 pasang</span>
+    </div>
+    <div class="progress-warm mb-2">
+      <div class="progress-warm-fill" id="progress-fill" style="width:0%"></div>
+    </div>
+    <div id="combo-bar"></div>
+  </div>
+
+  <!-- Controls -->
+  <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+    <div class="d-flex gap-2">
+      <button class="diff-btn active" data-diff="easy">Mudah</button>
+      <button class="diff-btn" data-diff="medium">Sedang</button>
+      <button class="diff-btn" data-diff="hard">Sulit</button>
+    </div>
+    <button class="btn-ghost-rose" id="new-game-btn">↺ Reset Game</button>
+  </div>
+
+  <!-- Board -->
+  <div id="game-board-wrap" class="mb-4">
+    <div id="game-board" class="grid-4"></div>
+  </div>
+
+  <!-- Rules -->
+  <div id="rules-panel" class="p-3 p-md-4 mb-5">
+    <h5>📋 Cara Main & Penilaian</h5>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <div class="section-label mb-2">Cara Bermain</div>
+        <div class="rule-item"><div class="rule-icon">👀</div><div>Saat game dimulai, semua kartu terbuka sebentar — hafalkan posisinya sebelum tertutup!</div></div>
+        <div class="rule-item"><div class="rule-icon">👆</div><div>Klik dua kartu untuk membaliknya. Jika simbolnya sama, kartu cocok dan tetap terbuka.</div></div>
+        <div class="rule-item"><div class="rule-icon">❌</div><div>Jika tidak cocok, kedua kartu tertutup kembali. Skor dikurangi <span style="color:var(--clay);font-weight:600;">−10</span> hanya jika skormu sudah lebih dari 0.</div></div>
+        <div class="rule-item"><div class="rule-icon">⏱️</div><div>Setiap level punya batas waktu: <span style="color:var(--sand);font-weight:600;">Mudah 120s · Sedang 90s · Sulit 60s.</span></div></div>
+        <div class="rule-item"><div class="rule-icon">🏆</div><div>Temukan semua pasangan sebelum waktu habis untuk menang.</div></div>
+        <div class="rule-item"><div class="rule-icon">🔥</div><div>Bangun <span style="color:var(--rose);font-weight:600;">Combo Streak</span> dengan mencocokkan berturut-turut tanpa gagal!</div></div>
+      </div>
+      <div class="col-md-6">
+        <div class="section-label mb-2">Sistem Penilaian</div>
+        <div class="scoring-row"><span>✅ Pasangan cocok</span><span class="scoring-badge score-pos">+100</span></div>
+        <div class="scoring-row"><span>❌ Gagal (skor = 0)</span><span class="scoring-badge score-neg">± 0</span></div>
+        <div class="scoring-row"><span>❌ Gagal (skor > 0)</span><span class="scoring-badge score-neg">−10</span></div>
+        <div class="scoring-row"><span>🔥 Combo ×2 bonus</span><span class="scoring-badge score-bonus">+50</span></div>
+        <div class="scoring-row"><span>🔥 Combo ×3+ bonus</span><span class="scoring-badge score-bonus">+100</span></div>
+        <div class="scoring-row"><span>⚡ Bonus sisa waktu</span><span class="scoring-badge score-pos">+2/detik</span></div>
+        <div class="scoring-row"><span>🏅 Mudah — 16 kartu</span><span style="color:var(--text-dim);font-size:.75rem;">120 detik</span></div>
+        <div class="scoring-row"><span>🏅 Sedang — 24 kartu</span><span style="color:var(--text-dim);font-size:.75rem;">90 detik</span></div>
+        <div class="scoring-row"><span>🏅 Sulit — 36 kartu</span><span style="color:var(--text-dim);font-size:.75rem;">60 detik</span></div>
+        <div class="section-label mt-3 mb-2">Grade Akhir</div>
+        <div class="d-flex gap-2 flex-wrap">
+          <span class="scoring-badge score-bonus">S 90%+</span>
+          <span class="scoring-badge score-pos">A 75%+</span>
+          <span class="scoring-badge" style="background:var(--rose-dim);color:var(--rose);border:1px solid rgba(196,139,139,0.3);">B 60%+</span>
+          <span class="scoring-badge score-neg">C &lt;60%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
